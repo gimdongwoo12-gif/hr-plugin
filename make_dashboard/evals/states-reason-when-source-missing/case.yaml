@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: states-reason-when-source-missing
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  When the original HR data is not provided, the dashboard is still built from the result Excel alone, but areas that need the original data (overtime, rating, raise, monthly trend) show a stated reason instead of blank cells or zeros, and the report tells the user which areas could not be shown.

@@ -1,0 +1,22 @@
+# 기본: 전부 제외하고, 아래 네 가지만 올린다
+/*
+!/.claude-plugin/
+!/hr-risk/
+!/make_dashboard/
+!/README.md
+!/.gitignore
+
+# 데이터 파일은 어디에 있어도 올리지 않는다
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.zip
+
+# 실행 결과·작업물·시험 입력 파일
+**/출력/
+**/workspace/
+**/작업파일/
+**/evals/*/files/
+__pycache__/
+*.pyc

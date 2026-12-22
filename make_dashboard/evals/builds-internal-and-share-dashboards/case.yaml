@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: builds-internal-and-share-dashboards
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Two single-file HTML dashboards are created: an internal one that refers to employees by source row number and a share one with random pseudonymous IDs and no score numbers. Neither contains employee names or numbers. The page states that the score is a priority order, not a probability. The report states the privacy check result.
